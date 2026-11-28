@@ -193,3 +193,50 @@ form .boton-secundario:hover {
   color: #b91c1c;
   font-size: 0.9rem;
 }
+
+/* Sesión 14: detalle, eliminar, conflicto y botones de la tarjeta */
+
+.panel {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 25px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.panel button,
+.receta-acciones button {
+  background-color: #f97316;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-right: 8px;
+}
+
+.panel .boton-claro,
+.receta-acciones button:not(.boton-peligro) {
+  background-color: #e5e7eb;
+  color: #374151;
+}
+
+.receta-acciones {
+  margin-top: 10px;
+}
+
+.receta-acciones .boton-peligro {
+  background-color: #fee2e2;
+  color: #b91c1c;
+}
+
+.aviso-conflicto {
+  background-color: #fef3c7;
+  border-color: #f59e0b;
+}
+
+.texto-instrucciones {
+  white-space: pre-line;
+}
